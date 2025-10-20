@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>簡單賽車遊戲</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>跑跑小精靈賽車</h1>
+    <div id="game-board">
+        <div id="player"></div>
+        <div id="ai-player"></div>
+    </div>
+    <div id="stats">
+        <span>我的分數: <span id="score-value">0</span></span>
+        <span style="margin-left: 20px;">距離: <span id="distance-value">0</span> m</span>
+        <br>
+                    <span>AI賽車的分數: <span id="ai-score-value-stats">0</span></span>
+        <span style="margin-left: 20px;">AI 生命: <span id="ai-lives-value">3</span></span>
+    </div>
+    <div id="game-over" class="hidden">
+        <h2>遊戲結束</h2>
+        <p>你的分數: <span id="final-score"></span></p>
+        <p>AI 分數: <span id="ai-final-score"></span></p>
+        <p id="winner-message"></p>
+        <button id="restart-button">重新開始</button>
+    </div>
+    <audio id="coin-sound" src="https://www.orangefreesounds.com/wp-content/uploads/2014/08/Mario-coin-sound.mp3" preload="auto"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

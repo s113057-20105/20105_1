@@ -1,0 +1,112 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #f0f0f0;
+    margin: 0;
+}
+
+#game-board {
+    width: 400px;
+    height: 600px;
+    background-color: #333;
+    border: 10px solid #666;
+    position: relative;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+#player {
+    width: 50px;
+    height: 80px;
+    background-color: transparent;
+    background-image: url('player-car.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    bottom: 10px;
+    left: 175px; /* Center the player initially */
+}
+
+#ai-player {
+    width: 50px;
+    height: 80px;
+    background-color: transparent;
+    background-image: url('ai-car.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: absolute;
+    bottom: 10px;
+    left: 50px; /* Initial position for AI */
+}
+
+.obstacle {
+    width: 50px;
+    height: 80px;
+    background-color: transparent;
+    position: absolute;
+}
+
+.coin {
+    width: 30px;
+    height: 30px;
+    background-color: gold;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.coin {
+    width: 30px;
+    height: 30px;
+    background-color: gold;
+    position: absolute;
+    border-radius: 50%;
+}
+
+.coin {
+    width: 30px;
+    height: 30px;
+    background-color: gold;
+    position: absolute;
+    border-radius: 50%;
+}
+
+#stats {
+    font-size: 22px;
+    margin-top: 10px;
+    color: #333;
+}
+
+#game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+#ai-score {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 18px;
+}
+
+#ai-score {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-size: 18px;
+}
